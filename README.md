@@ -1,0 +1,18 @@
+# Dashboard Operacional
+
+Aplicação web para gestão de tarefas operacionais, com foco em organização,
+workflow de status e persistência local.
+
+## Funcionalidades
+- Cadastro, edição e exclusão de tarefas (CRUD)
+- Filtros por status, prioridade e responsável
+- Workflow de status
+- Ordenação automática
+- Persistência via LocalStorage
+
+## Tecnologias
+- HTML5
+- CSS3
+- JavaScript (Vanilla)
+
+## Deploy
