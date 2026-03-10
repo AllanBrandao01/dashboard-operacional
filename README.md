@@ -17,6 +17,3 @@ workflow de status e persistência local.
 
 ## Deploy
 https://dashboard-operacional.vercel.app/
-
-# dashboard-operacional
-Dashboard operacional para gestão de tarefas, com workflow de status, filtros e persistência local.
